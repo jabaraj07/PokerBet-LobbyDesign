@@ -1,0 +1,129 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# =========================
+# Xcode / iOS
+# =========================
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+ios/.xcode.env.local
+ios/.xcode.env.*
+ios/*.orig          # Merge conflict backup files
+
+# CocoaPods
+ios/Pods/
+vendor/bundle/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# =========================
+# Android / IntelliJ / Gradle
+# =========================
+.gradle/
+build/
+.idea/
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.log
+
+# Keystores
+*.keystore
+!debug.keystore
+*.jks
+
+# Release / Debug APKs or Bundles
+android/app/release/
+android/app/debug/
+*.apk
+*.aab
+
+# =========================
+# Node.js / React Native
+# =========================
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Metro cache & health check
+.metro-health-check*
+.expo/
+dist/
+tmp/
+
+# React Native specific
+*.jsbundle
+*.packager.js
+index.android.bundle
+index.ios.bundle
+
+# =========================
+# Fastlane (Automation)
+# =========================
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+# Firebase Configs
+google-services.json       # Android Firebase config
+GoogleService-Info.plist   # iOS Firebase config
+
+# Certificates & Keys
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+debug.log
+
+# =========================
+# Miscellaneous
+# =========================
+*.bak
+*.tmp
+*.swp
+*.swo
+*.orig
+Thumbs.db
+ehthumbs.db

@@ -1,0 +1,15 @@
+{
+  "extends": "@tsconfig/react-native/tsconfig.json",
+  "include": ["src", "declarations.d.ts"]
+
+  // "compilerOptions": {
+  //   "jsx": "react-jsx", // ✅ Enables JSX (for React 17+)
+  //   "noEmit": true,
+  //   "allowJs": true,
+  //   "esModuleInterop": true,
+  //   "moduleResolution": "node",
+  //   "resolveJsonModule": true,
+  //   "isolatedModules": true
+  // },
+  // "include": ["**/*"]
+}
